@@ -1,0 +1,9 @@
+empty_list=[]
+print(empty_list)
+numbers=[3,4,6,7,9,10]
+print(numbers)
+triples=[1,2,5]*3
+print(triples)
+list=[100,200,300,400,500,600]
+list=list[::-1]
+print(list)
